@@ -1,0 +1,9 @@
+[submodule "vision_opencv"]
+	path = vision_opencv
+	url = https://github.com/ros-perception/vision_opencv.git
+[submodule "image_common"]
+	path = image_common
+	url = https://github.com/ros-perception/image_common.git
+[submodule "vision_msgs"]
+	path = vision_msgs
+	url = https://github.com/ros-perception/vision_msgs.git
